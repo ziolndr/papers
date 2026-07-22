@@ -1,0 +1,7 @@
+{
+  "vertical": "papers",
+  "sources": [
+    "openalex",
+    "openalex-api"
+  ]
+}

@@ -20,5 +20,7 @@
     "papers adjacent to pilot-wave phase locking"
   ],
   "accent": "#d8e5ff",
-  "renderer": "paper-v1"
+  "renderer": "paper-v1",
+  "mode": "passthrough",
+  "field_dir": "/Users/joeltroutii/ARBITER_VERTICAL_FIELDS/papers"
 }
