@@ -1,0 +1,2016 @@
+{
+  "schema_version": 1,
+  "vertical": "papers",
+  "product": "PAPERS",
+  "domain": "papers.actualgeneralintelligence.com",
+  "renderer": "paper-v1",
+  "release_id": "20260722T195158Z",
+  "created_at": "2026-07-22T19:51:58.554823+00:00",
+  "measurement": {
+    "dimensions": 72,
+    "use_freq": true
+  },
+  "admission": {
+    "types": [
+      "paper",
+      "research",
+      "academic_paper"
+    ],
+    "bridge_sources": [
+      "openalex"
+    ]
+  },
+  "count": 716588,
+  "units": 248,
+  "shards": [
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000001/manifest.json",
+      "count": 199959,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:42:11.873337+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000002/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:42:14.482096+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000003/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:01.300616+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000004/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:02.579454+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000005/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:05.282670+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000006/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:07.834398+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000007/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:08.437486+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000008/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:09.003783+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000009/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:11.189090+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000010/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:12.269010+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000011/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:12.930666+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000012/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:13.535619+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000013/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:14.348523+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000014/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:15.097457+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000015/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:15.834735+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000016/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:16.436115+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000017/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:17.222740+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000018/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:17.900507+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000019/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:18.572282+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000020/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:20.272948+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000021/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:20.874717+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000022/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:21.493674+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000023/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:22.574115+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000024/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:23.897784+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000025/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:24.466290+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000026/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:25.178964+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000027/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:25.866278+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000028/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:26.505390+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000029/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:27.154070+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000030/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:27.890955+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000031/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:28.580318+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000032/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:29.382770+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000033/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:30.172248+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000034/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:30.815684+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000035/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:31.522365+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000036/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:32.237700+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000037/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:32.869661+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000038/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:33.555377+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000039/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:34.429649+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000040/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:35.269506+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000041/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:35.890879+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000042/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:36.693725+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000043/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:37.633793+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000044/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:38.559865+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000045/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:39.322979+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000046/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:40.406122+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000047/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:41.212634+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000048/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:42.048807+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000049/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:42.892145+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000050/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:43.861381+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000051/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:45.353325+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000052/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:46.262473+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000053/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:47.667777+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000054/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:48.732332+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000055/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:50.412049+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000056/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:51.216905+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000057/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:52.066062+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000058/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:53.070919+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000059/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:54.109774+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000060/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:55.173165+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000061/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:56.240527+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000062/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:57.424993+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000063/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:58.452018+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000064/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:56:59.436743+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000065/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:00.161076+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000066/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:01.041580+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000067/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:01.788885+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000068/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:02.607572+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000069/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:03.361887+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000070/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:04.248941+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000071/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:04.996478+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000072/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:06.027902+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000073/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:06.953739+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000074/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:07.865958+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000075/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:08.716195+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000076/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:09.596500+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000077/manifest.json",
+      "count": 7,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:10.691559+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000078/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:11.564164+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000079/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:12.470448+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000080/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:13.360306+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000081/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:14.213980+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000082/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:15.536381+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000083/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:16.498065+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000084/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:17.354960+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000085/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:18.342807+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000086/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:19.661049+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000087/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:20.733267+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000088/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:22.054513+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000089/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:22.903473+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000090/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:23.831492+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000091/manifest.json",
+      "count": 5,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:24.857789+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000092/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:25.860864+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000093/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:26.470209+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000094/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:27.386249+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000095/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:28.773479+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000096/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:29.748874+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000097/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:30.809790+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000098/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:31.903327+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000099/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:33.067741+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000100/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:34.078702+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000101/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:35.314917+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000102/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:36.622778+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000103/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:38.061617+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000104/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:39.277485+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000105/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:40.388958+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000106/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:41.435302+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000107/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:42.601179+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000108/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:43.668704+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000109/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:44.734563+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000110/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:45.905122+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000111/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:46.773884+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000112/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:48.217482+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000113/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:49.289840+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000114/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:50.394752+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000115/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:51.569118+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000116/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:52.742276+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000117/manifest.json",
+      "count": 8,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:53.893745+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000118/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:55.031481+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000119/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:56.215911+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000120/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:57.237536+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000121/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:58.224666+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000122/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:57:59.379404+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000123/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:00.590589+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000124/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:01.755535+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000125/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:02.902115+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000126/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:04.038517+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000127/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:05.157702+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000128/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:06.152636+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000129/manifest.json",
+      "count": 6,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:07.598086+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000130/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:08.778124+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000131/manifest.json",
+      "count": 7,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:10.394534+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000132/manifest.json",
+      "count": 5,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:11.855731+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000133/manifest.json",
+      "count": 5,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:13.018573+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000134/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:14.251074+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000135/manifest.json",
+      "count": 5,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:15.718493+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000136/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:16.879582+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000137/manifest.json",
+      "count": 8,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:18.690165+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000138/manifest.json",
+      "count": 5,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:19.623901+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000139/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:20.781166+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000140/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:21.976030+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000141/manifest.json",
+      "count": 6,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:23.448298+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000142/manifest.json",
+      "count": 5,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:24.995743+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000143/manifest.json",
+      "count": 5,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:26.317927+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000144/manifest.json",
+      "count": 7,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:28.116241+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000145/manifest.json",
+      "count": 7,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:29.929889+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000146/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:31.162321+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000147/manifest.json",
+      "count": 5,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:32.470548+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000148/manifest.json",
+      "count": 6,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:33.939611+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000149/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:35.004875+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000150/manifest.json",
+      "count": 7,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:36.752838+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000151/manifest.json",
+      "count": 9,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:38.774699+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000152/manifest.json",
+      "count": 5,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:40.425681+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000153/manifest.json",
+      "count": 5,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:41.812529+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000154/manifest.json",
+      "count": 9,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:43.698714+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000155/manifest.json",
+      "count": 6,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:45.186074+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000156/manifest.json",
+      "count": 7,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:46.847293+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000157/manifest.json",
+      "count": 6,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:48.370646+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000158/manifest.json",
+      "count": 6,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:49.809169+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000159/manifest.json",
+      "count": 5,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:51.100769+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000160/manifest.json",
+      "count": 5,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:52.407242+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000161/manifest.json",
+      "count": 8,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:54.172924+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000162/manifest.json",
+      "count": 6,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:55.816146+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000163/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:57.032024+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000164/manifest.json",
+      "count": 10,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:58:59.096311+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000165/manifest.json",
+      "count": 8,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:00.873705+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000166/manifest.json",
+      "count": 8,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:02.597606+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000167/manifest.json",
+      "count": 9,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:04.474248+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000168/manifest.json",
+      "count": 7,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:06.087493+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000169/manifest.json",
+      "count": 9,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:07.942347+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000170/manifest.json",
+      "count": 10,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:09.978410+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000171/manifest.json",
+      "count": 8,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:11.751240+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000172/manifest.json",
+      "count": 9,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:13.819444+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000173/manifest.json",
+      "count": 7,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:15.710709+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000174/manifest.json",
+      "count": 16,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:18.682103+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000175/manifest.json",
+      "count": 8,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:20.524345+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000176/manifest.json",
+      "count": 10,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:22.566360+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000177/manifest.json",
+      "count": 7,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:24.206654+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000178/manifest.json",
+      "count": 9,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:26.084980+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000179/manifest.json",
+      "count": 7,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:27.901214+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000180/manifest.json",
+      "count": 8,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:30.031935+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000181/manifest.json",
+      "count": 13,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:32.784838+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000182/manifest.json",
+      "count": 12,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:35.369256+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000183/manifest.json",
+      "count": 12,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:37.895579+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000184/manifest.json",
+      "count": 9,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:39.808179+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000185/manifest.json",
+      "count": 12,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:42.169693+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000186/manifest.json",
+      "count": 10,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:44.277760+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000187/manifest.json",
+      "count": 10,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:46.338589+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000188/manifest.json",
+      "count": 13,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:49.028026+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000189/manifest.json",
+      "count": 12,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:51.545919+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000190/manifest.json",
+      "count": 14,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:54.284353+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000191/manifest.json",
+      "count": 15,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T12:59:57.246939+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000192/manifest.json",
+      "count": 16,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:00:00.863935+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000193/manifest.json",
+      "count": 19,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:00:04.741567+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000194/manifest.json",
+      "count": 12,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:00:07.099486+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000195/manifest.json",
+      "count": 14,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:00:09.716476+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000196/manifest.json",
+      "count": 27,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:00:15.415713+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000197/manifest.json",
+      "count": 23,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:00:20.198271+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000198/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:00:26.515118+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000199/manifest.json",
+      "count": 48,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:00:34.406142+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000200/manifest.json",
+      "count": 15,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:00:37.373545+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000201/manifest.json",
+      "count": 46,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:00:44.166907+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000202/manifest.json",
+      "count": 26,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:00:49.453629+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000203/manifest.json",
+      "count": 32,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:00:55.364945+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000204/manifest.json",
+      "count": 63,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:01:03.022972+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000205/manifest.json",
+      "count": 31,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:01:08.971201+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000206/manifest.json",
+      "count": 36,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:01:15.445457+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000207/manifest.json",
+      "count": 41,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:01:22.414018+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000208/manifest.json",
+      "count": 21,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:01:26.580741+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000209/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:01:32.129650+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000210/manifest.json",
+      "count": 34,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:01:39.949926+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000211/manifest.json",
+      "count": 36,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:01:48.307766+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000212/manifest.json",
+      "count": 28,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:01:54.345143+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000213/manifest.json",
+      "count": 39,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:02:01.817172+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000214/manifest.json",
+      "count": 31,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:02:08.185861+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000215/manifest.json",
+      "count": 44,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:02:15.385357+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000216/manifest.json",
+      "count": 135,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:02:26.536281+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000217/manifest.json",
+      "count": 12,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:02:29.035645+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000218/manifest.json",
+      "count": 150,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:02:41.029258+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000219/manifest.json",
+      "count": 84,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:02:56.711086+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000220/manifest.json",
+      "count": 136,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:03:14.505693+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000221/manifest.json",
+      "count": 241,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:04:01.120214+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000222/manifest.json",
+      "count": 297,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:04:52.172755+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000223/manifest.json",
+      "count": 233,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:05:37.717978+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000224/manifest.json",
+      "count": 1433,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:09:42.905726+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000225/manifest.json",
+      "count": 2275,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:16:47.510785+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000226/manifest.json",
+      "count": 2628,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:25:02.182969+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000227/manifest.json",
+      "count": 4731,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T13:41:32.378793+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000228/manifest.json",
+      "count": 4952,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T14:36:31.149066+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000229/manifest.json",
+      "count": 6062,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T14:55:08.822730+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000230/manifest.json",
+      "count": 8831,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T15:25:05.595906+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000231/manifest.json",
+      "count": 20256,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T15:59:55.544262+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000232/manifest.json",
+      "count": 9883,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T16:27:26.846854+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000233/manifest.json",
+      "count": 10816,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T17:14:19.157907+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000234/manifest.json",
+      "count": 13638,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T17:59:07.318593+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000235/manifest.json",
+      "count": 12417,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T18:43:33.012003+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000236/manifest.json",
+      "count": 15251,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T19:26:32.118682+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000237/manifest.json",
+      "count": 14843,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T20:08:11.097197+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000238/manifest.json",
+      "count": 14046,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T20:46:02.182307+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000239/manifest.json",
+      "count": 13565,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T21:24:20.238056+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000240/manifest.json",
+      "count": 13795,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T22:00:42.880858+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000241/manifest.json",
+      "count": 15079,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T22:35:42.763585+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000242/manifest.json",
+      "count": 17457,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-15T23:16:43.381661+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000243/manifest.json",
+      "count": 33961,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T01:20:59.318762+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000244/manifest.json",
+      "count": 25915,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T05:51:15.591507+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000245/manifest.json",
+      "count": 72237,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T09:32:11.490173+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000246/manifest.json",
+      "count": 59954,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T11:57:49.767374+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000247/manifest.json",
+      "count": 60011,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T14:25:05.450793+00:00"
+    },
+    {
+      "source": "openalex",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/openalex/shard-000248/manifest.json",
+      "count": 59816,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T17:01:21.229886+00:00"
+    }
+  ],
+  "universal_snapshot": {
+    "count": 2304804,
+    "units": 6438,
+    "updated_at": "2026-07-22T11:27:14+00:00"
+  }
+}

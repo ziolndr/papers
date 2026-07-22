@@ -1,0 +1,9 @@
+{
+  "name": "agi-papers",
+  "private": false,
+  "version": "1.0.0",
+  "description": "Interrogate research by meaning.",
+  "scripts": {
+    "dev": "python3 server.py --port 8810"
+  }
+}

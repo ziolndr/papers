@@ -1,0 +1,24 @@
+{
+  "slug": "papers",
+  "name": "PAPERS",
+  "repo": "agi-papers",
+  "domain": "papers.actualgeneralintelligence.com",
+  "filter": "papers",
+  "types": [
+    "paper",
+    "research",
+    "academic_paper"
+  ],
+  "sources": [
+    "openalex"
+  ],
+  "tagline": "Interrogate research by meaning.",
+  "placeholder": "What are you trying to understand across the research?",
+  "examples": [
+    "evidence that contradicts the dominant explanation",
+    "mechanisms connecting inflammation and cognition",
+    "papers adjacent to pilot-wave phase locking"
+  ],
+  "accent": "#d8e5ff",
+  "renderer": "paper-v1"
+}
